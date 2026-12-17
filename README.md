@@ -2,6 +2,18 @@
 
 A Python-based FP&A project that combines a driver-based planning model with an automated monthly actual vs budget variance analysis workflow. The project mirrors how FP&A teams translate operating assumptions into forecasts and then reconcile performance through structured variance analysis and management-ready reporting.
 
+## Results at a Glance
+
+![Where the EBITDA miss came from](04_dashboards/ytd_variance_by_account.svg)
+
+- Jan–Apr 2025 EBITDA landed **$53.9K below budget**
+- **Sales & marketing overspend drove $29.2K (54%)** of the miss, over plan every month
+- Revenue missed in 3 of 4 months; February beat on stronger expansion revenue
+
+![Monthly revenue vs. S&M variance](04_dashboards/monthly_revenue_vs_sm.svg)
+
+![Driver-based plan forecast](04_dashboards/driver_based_forecast.svg)
+
 ## Problem Context
 
 Top-down forecasting approaches often obscure the underlying business drivers that explain financial performance. FP&A teams rely on driver-based planning models and systematic variance analysis to understand why results differ from plan and to communicate those insights clearly to stakeholders.
