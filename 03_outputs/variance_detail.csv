@@ -1,0 +1,25 @@
+month,account,category,budget,actual,variance,variance_pct,result,needs_commentary,driver
+2025-01-01,Revenue,Revenue,456923.0,448000.0,-8923.0,-0.0195,Unfavorable,Yes,Slower new customer acquistion
+2025-01-01,COGS,COGS,-91385.0,-93500.0,-2115.0,-0.0231,Unfavorable,No,
+2025-01-01,Sales & Marketing,Opex,-159923.0,-172000.0,-12077.0,-0.0755,Unfavorable,Yes,Front-loaded growth campaign spend
+2025-01-01,R&D,Opex,-68538.0,-69800.0,-1262.0,-0.0184,Unfavorable,No,
+2025-01-01,G&A,Opex,-54831.0,-56000.0,-1169.0,-0.0213,Unfavorable,No,
+2025-01-01,EBITDA,EBITDA,82246.0,56700.0,-25546.0,-0.3106,Unfavorable,,Driven by S&M overspend and revenue miss
+2025-02-01,Revenue,Revenue,452111.0,460500.0,8389.0,0.0186,Favorable,Yes,Stronger-than-expected expansion revenue
+2025-02-01,COGS,COGS,-90422.0,-91200.0,-778.0,-0.0086,Unfavorable,No,
+2025-02-01,Sales & Marketing,Opex,-158239.0,-165500.0,-7261.0,-0.0459,Unfavorable,Yes,Elevated paid acquisiton cost
+2025-02-01,R&D,Opex,-67817.0,-68400.0,-583.0,-0.0086,Unfavorable,No,
+2025-02-01,G&A,Opex,-54253.0,-55100.0,-847.0,-0.0156,Unfavorable,No,
+2025-02-01,EBITDA,EBITDA,81380.0,80300.0,-1080.0,-0.0133,Unfavorable,,Revenue upside partially offset by higher S&M spend
+2025-03-01,Revenue,Revenue,447686.0,442000.0,-5686.0,-0.0127,Unfavorable,Yes,
+2025-03-01,COGS,COGS,-89537.0,-90800.0,-1263.0,-0.0141,Unfavorable,No,
+2025-03-01,Sales & Marketing,Opex,-156690.0,-158900.0,-2210.0,-0.0141,Unfavorable,No,
+2025-03-01,R&D,Opex,-67153.0,-66900.0,253.0,0.0038,Favorable,No,
+2025-03-01,G&A,Opex,-53722.0,-54300.0,-578.0,-0.0108,Unfavorable,No,
+2025-03-01,EBITDA,EBITDA,80584.0,71100.0,-9484.0,-0.1177,Unfavorable,,
+2025-04-01,Revenue,Revenue,443159.0,438200.0,-4959.0,-0.0112,Unfavorable,No,Softer new-logo conversion
+2025-04-01,COGS,COGS,-88632.0,-90100.0,-1468.0,-0.0166,Unfavorable,No,
+2025-04-01,Sales & Marketing,Opex,-155106.0,-162800.0,-7694.0,-0.0496,Unfavorable,Yes,Continued investment in demand generation
+2025-04-01,R&D,Opex,-66474.0,-67900.0,-1426.0,-0.0215,Unfavorable,No,
+2025-04-01,G&A,Opex,-53179.0,-55400.0,-2221.0,-0.0418,Unfavorable,No,
+2025-04-01,EBITDA,EBITDA,79768.0,62000.0,-17768.0,-0.2227,Unfavorable,,Unfavorable variance driven by revenue softness and S&M overspend

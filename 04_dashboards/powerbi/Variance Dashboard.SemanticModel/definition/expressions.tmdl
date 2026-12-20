@@ -1,0 +1,5 @@
+expression DataFolder = "\\Mac\Home\Downloads\fpna-monthly-variance-analysis\03_outputs\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: b7df26ed-ceef-410a-811e-fee7a4b3ac6d
+
+	annotation PBI_ResultType = Text
+

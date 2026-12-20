@@ -1,0 +1,79 @@
+table variance_detail
+	lineageTag: 58085622-c929-42ac-88ce-b0347b6a4e23
+
+	column month
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: f07d0b2d-e3f4-442d-81cc-667899018a6b
+		summarizeBy: none
+		sourceColumn: month
+
+	column account
+		dataType: string
+		lineageTag: 215c1860-aaf8-4f7b-8a14-4f86f2106db1
+		summarizeBy: none
+		sourceColumn: account
+
+	column category
+		dataType: string
+		lineageTag: 9ba97ebc-cc45-4cf0-9e31-2147170520c0
+		summarizeBy: none
+		sourceColumn: category
+
+	column budget
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 8ffc8cd3-6e04-417f-8a76-83669574d08d
+		summarizeBy: none
+		sourceColumn: budget
+
+	column actual
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 4974f3cb-d38f-4421-94f8-640963b30679
+		summarizeBy: none
+		sourceColumn: actual
+
+	column variance
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 7439b682-791a-40fa-a2a3-fbcca6833a0d
+		summarizeBy: none
+		sourceColumn: variance
+
+	column variance_pct
+		dataType: double
+		formatString: 0.0%
+		lineageTag: a6452ef5-72ba-43a5-a88f-b9a6106b3952
+		summarizeBy: none
+		sourceColumn: variance_pct
+
+	column result
+		dataType: string
+		lineageTag: 17ac3edc-cabc-4bfa-8515-12a8c8213bf2
+		summarizeBy: none
+		sourceColumn: result
+
+	column needs_commentary
+		dataType: string
+		lineageTag: 2d112642-042b-4ba1-a69d-43b88a804f77
+		summarizeBy: none
+		sourceColumn: needs_commentary
+
+	column driver
+		dataType: string
+		lineageTag: 29c26f97-20f1-4368-b73d-2719c2c920f3
+		summarizeBy: none
+		sourceColumn: driver
+
+	partition variance_detail = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "variance_detail.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.TransformColumns(Promoted, {{"budget", each if _ = "" then null else _}, {"actual", each if _ = "" then null else _}, {"variance", each if _ = "" then null else _}, {"variance_pct", each if _ = "" then null else _}}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"month", type date}, {"account", type text}, {"category", type text}, {"budget", type number}, {"actual", type number}, {"variance", type number}, {"variance_pct", type number}, {"result", type text}, {"needs_commentary", type text}, {"driver", type text}}, "en-US")
+				in
+				    Typed
+

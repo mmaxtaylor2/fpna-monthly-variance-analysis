@@ -1,0 +1,47 @@
+table _Measures
+	lineageTag: 7be5b7bf-07cf-495e-8a76-f130065b4f72
+
+	measure 'Budget EBITDA' = CALCULATE ( SUM ( variance_detail[budget] ), variance_detail[account] = "EBITDA" )
+		formatString: \$#,0
+		lineageTag: e20f7584-4aef-4558-ad16-6cca84d76d99
+
+	measure 'Actual EBITDA' = CALCULATE ( SUM ( variance_detail[actual] ), variance_detail[account] = "EBITDA" )
+		formatString: \$#,0
+		lineageTag: 96eda652-a7a0-44e1-b138-25a939d5d9f7
+
+	measure 'EBITDA Variance' = [Actual EBITDA] - [Budget EBITDA]
+		formatString: \$#,0
+		lineageTag: 841c550b-5bc8-4b51-9ffe-cd023990060d
+
+	measure 'S&M Share of Miss' = DIVIDE ( CALCULATE ( SUM ( variance_detail[variance] ), variance_detail[account] = "Sales & Marketing" ), [EBITDA Variance] )
+		formatString: 0%
+		lineageTag: eaf18292-8f7a-450a-9cd4-854498fe9f63
+
+	measure 'Items Needing Commentary' = CALCULATE ( COUNTROWS ( variance_detail ), variance_detail[needs_commentary] = "Yes" )
+		formatString: 0
+		lineageTag: 50b2d28f-28e0-4aac-ab96-93f8c4b40493
+
+	measure 'Revenue Variance' = SUM ( monthly_summary[revenue_variance] )
+		formatString: \$#,0
+		lineageTag: 34a89bbf-ab66-46cf-bf4c-c70a2c38ab31
+
+	measure 'S&M Variance' = SUM ( monthly_summary[sm_variance] )
+		formatString: \$#,0
+		lineageTag: 26c55a4b-6e42-4126-9a2c-e6017c254fbc
+
+	measure 'Variance' = SUM ( variance_detail[variance] )
+		formatString: \$#,0
+		lineageTag: e3ecbccd-ea59-49e2-b1bd-791e82d1a4f2
+
+	column Value
+		dataType: string
+		isHidden
+		lineageTag: cf122110-e7c2-439e-b602-96db74be3572
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Value]
+
+	partition _Measures = calculated
+		mode: import
+		source = { "" }
+
