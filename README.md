@@ -2,6 +2,8 @@
 
 A monthly budget vs. actual workflow for a simulated SaaS company: a driver-based budget, a Python variance engine, and a Power BI dashboard that tells management where the EBITDA miss came from and which line items need commentary.
 
+**Tools:** Python (pandas) · Excel · Power BI (DAX)
+
 ![Where the EBITDA miss came from](04_dashboards/ytd_variance_by_account.svg)
 
 ## The Story (STAR)
@@ -45,7 +47,7 @@ python 02_models/variance_engine.py
 | `05_planning_models/` | Budget and actuals workbook, plus the driver-based revenue model |
 | `02_models/variance_engine.py` | Variances, materiality flags, EBITDA bridge |
 | `03_outputs/` | `variance_detail.csv`, `ebitda_bridge.csv`, `monthly_summary.csv` |
-| `04_dashboards/` | Charts and the Power BI project (`powerbi/`). Dashboard screenshots will be added once it's opened in Power BI Desktop |
+| `04_dashboards/` | Charts and the Power BI project (`powerbi/`). Open the `.pbip` in Power BI Desktop and refresh |
 
 ![Driver-based plan forecast](04_dashboards/driver_based_forecast.svg)
 
