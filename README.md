@@ -64,4 +64,18 @@ python 02_models/variance_engine.py
 - The company and its figures are simulated.
 - The $5K or 5% materiality rule is a common FP&A convention. It's set at the top of the engine and easy to change.
 
+## Pipeline
+
+```mermaid
+flowchart LR
+    A["Variance Engine.xlsx<br/>budget + actuals"] --> B["variance_engine.py"]
+    B --> C{"Materiality<br/>$5K or 5%"}
+    C -->|flagged| D["Commentary list<br/>6 of 20 lines"]
+    B --> E["EBITDA bridge"]
+    B --> F["Monthly summary"]
+    D --> G["Power BI<br/>bridge + monthly detail"]
+    E --> G
+    F --> G
+```
+
 **Skills:** FP&A · budget vs. actual · variance analysis · driver-based planning · Python · Power BI · DAX
