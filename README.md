@@ -26,6 +26,14 @@ A monthly budget vs. actual workflow for a simulated SaaS company: a driver-base
 
 ![Monthly revenue vs. S&M variance](04_dashboards/monthly_revenue_vs_sm.svg)
 
+## Dashboard
+
+Dashboard preview, drawn from the same data and measures as the Power BI report in [`04_dashboards/powerbi/`](04_dashboards/powerbi/).
+
+![Ebitda bridge](04_dashboards/powerbi/screenshots/1_ebitda_bridge.png)
+
+![Monthly detail](04_dashboards/powerbi/screenshots/2_monthly_detail.png)
+
 ## What the Engine Changes
 
 | Step | By hand | With the engine |
