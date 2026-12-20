@@ -2,6 +2,8 @@
 
 **Skills:** Python (pandas) · Excel · Power BI (DAX) · budget vs. actual · variance analysis · driver-based planning
 
+**Keywords:** Budget vs. actual · Variance analysis · Month-end close · Management reporting · KPI dashboards
+
 I built this to automate the monthly budget vs. actual review for a simulated SaaS company. A Python engine compares every account and month to budget, builds the EBITDA bridge, and flags only the lines that need commentary, instead of checking all 20 by hand.
 
 ![EBITDA bridge](04_dashboards/powerbi/screenshots/1_ebitda_bridge.png)
