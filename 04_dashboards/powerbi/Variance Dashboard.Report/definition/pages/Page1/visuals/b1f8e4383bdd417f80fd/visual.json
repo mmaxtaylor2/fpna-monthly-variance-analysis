@@ -85,7 +85,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'EBITDA came in $53.9K below budget; sales and marketing overspend drove 54% of the miss'"
+                  "Value": "'EBITDA missed by $53.9K; S&M drove 54% of it'"
                 }
               }
             },
